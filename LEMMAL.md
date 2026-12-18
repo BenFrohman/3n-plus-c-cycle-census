@@ -1,7 +1,7 @@
 <!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
 # Lemma L — cycles and rays
 
-**Status: OPEN.** This file is not a proof of the Collatz conjecture.
+Lemma L remains open; this file records the structure of the reduction.
 
 Author: Benjamin Stanley Frohman (frohmanbenjamin@gmail.com)
 
